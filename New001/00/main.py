@@ -74,7 +74,7 @@ while True:
             if closed:
                 closed_eyes += 1
 
-        # ✅ FIXED LOGIC: Even one closed eye counts
+        #FIXED LOGIC: Even one closed eye counts
         if closed_eyes >= 1:
             eyes_closed = True
         break  # process only one face
@@ -127,3 +127,4 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+
